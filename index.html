@@ -195,6 +195,20 @@ footer small{font-size:13px;color:#6E9486}
   html{scroll-behavior:auto}.frond{animation:none}
   .gal-item img{transition:none}
 }
+  /* Footer centering fix */
+footer,
+footer > div {
+  text-align: center;
+  text-wrap: balance;
+}
+footer svg {
+  display: block !important;
+  margin: 28px auto 24px !important;
+}
+footer > div > div:first-child {
+  position: relative;
+  left: -6px; /* centers the script logo */
+}
 </style>
 </head>
 <body>
